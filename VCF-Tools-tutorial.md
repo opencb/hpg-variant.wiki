@@ -194,6 +194,12 @@ However, if you want to be more strict and accept only variants with **exactly t
 
   `hpg-var-vcf merge --vcf-list your_vcf_file_1.vcf,your_vcf_file_2.vcf,your_vcf_file_N.vcf --strict-ref`
   
+### Chromosome list
+
+By default, HPG Variant will look for the list of chromosomes for a species on CellBase. In case a CellBase host is not reachable or the species not supported, the argument _--chrom-list_ can be used to provide a file with this content.
+
+Chromosomes must be listed one per line, in the same order as in the input VCF files to merge. This means the chromosomes in all the VCF files must follow this order, although not necessarily be the same.
+
 ### Filling missing data
 
 As stated before, sample fields in the output file are structured according to the union of all FORMATs. If one of these fields was absent in the source file, it is filled with the missing symbol.
@@ -230,13 +236,13 @@ Since the FILTER and INFO columns from the corresponding source file will be los
 
   `hpg-var-vcf merge --vcf-list your_vcf_file_1.vcf,your_vcf_file_2.vcf,your_vcf_file_N.vcf --copy-filter --copy-info`
   
-:warning: The size of the output file will grow exponentially when old FILTER and INFO values are inserted! :warning: 
+:warning: The size of the output file will grow exponentially when old FILTER and INFO values are inserted!
 
 ### Redirecting the output
 
 By default, HPG Variant saves its output in the /tmp/variant/ folder. If you want to use a different one, you can set the _--outdir_ flag, or edit the _global/outdir_ property of the file _$(HOME)/.hpg-variant/hpg-variant.conf_. This file will be created the first time you run HPG Variant, so you can run it once with the _--outdir_ flag set, then edit the _global/outdir_ entry of the configuration file.
 
-:warning: If you run HPG Variant several times in a row, don't forget to save the results in different folders! The contents of the output folder are overwritten with each execution. :warning:
+:warning: If you run HPG Variant several times in a row, don't forget to save the results in different folders! The contents of the output folder are overwritten with each execution.
 
 ## Advanced configuration
 There are some other options that may improve the performance of HPG Variant but are not recommended to tweak without basic knowledge of the machine architecture where the application runs. These are:
