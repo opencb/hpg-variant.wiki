@@ -10,7 +10,7 @@ Resolving the effect of variants is a crucial step in variant analysis, here we 
 
   `hpg-var-effect {--vcf-file} [--exclude | --url | --num-threads]`
   
-More info about Variant Effect is available through its [tutorial](variant_effect_tutorial).
+More info about Variant Effect is available through its [[tutorial|Variant-Effect-Tutorial]].
 
 ## GWAS analysis (inspired by PLINK)
 
@@ -18,7 +18,7 @@ Genome-wide association study (GWAS) analysis have been used for many years in G
 
   `hpg-var-gwas { assoc | tdt | ... } {--ped-file} ...`
   
-More info about Variant GWAS is available through its [tutorial](gwas_tutorial).
+More info about Variant GWAS is available through its [[tutorial|GWAS-Tutorial]].
 
 ## Variant Call Format (VCF) management tools
 
@@ -26,7 +26,7 @@ Accelerates the preprocessing of VCF files, allowing to filter their entries but
 
   `hpg-var-vcf { filter | merge | split | stats } ...`
   
-More info about Variant VCF Tools is available through its [tutorial](vcf_tools_tutorial).
+More info about Variant VCF Tools is available through its [[tutorial|VCF-Tools-Tutorial]].
 
 ## User's guide
 
